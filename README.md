@@ -24,7 +24,6 @@ I design and build maintainable web systems, optimization tools, and backend API
 | :--- | :--- | :--- |
 | **[ShiftSync](https://github.com/lequangphuc28102007-glitch/auto-shift-scheduler)** | Automated weekly staff scheduling & constraint optimization | Next.js · FastAPI · PostgreSQL · Redis/RQ · OR-Tools · Docker |
 | **[Event Management API](https://github.com/lequangphuc28102007-glitch/HCMKS25CNTT5_API_Event_Management)** | Secure REST API with JWT authentication, RBAC & migrations | FastAPI · SQLAlchemy · MySQL · Pydantic Settings |
-| **[EnglishFLOW](https://github.com/lequangphuc28102007-glitch)** | Interactive EdTech frontend with simulated dialogue flows | React · TypeScript · Modern UI/UX |
 | **[VoltGo Station](https://github.com/lequangphuc28102007-glitch)** | Applied data structures, algorithms & automated testing | Algorithms · Unit Testing |
 | **[Social Network SQL](https://github.com/lequangphuc28102007-glitch)** | Relational database design, indexing & stored procedures | SQL · Query Optimization |
 | **[Learning Portal API](https://github.com/lequangphuc28102007-glitch)** | Authorization middleware & request monitoring | Backend · Middleware · Logging |
