@@ -28,6 +28,7 @@ I design and build maintainable web systems, optimization tools, and backend API
 | **[VoltGo Station](https://github.com/lequangphuc28102007-glitch)** | Applied data structures, algorithms & automated testing | Algorithms · Unit Testing |
 | **[Social Network SQL](https://github.com/lequangphuc28102007-glitch)** | Relational database design, indexing & stored procedures | SQL · Query Optimization |
 | **[Learning Portal API](https://github.com/lequangphuc28102007-glitch)** | Authorization middleware & request monitoring | Backend · Middleware · Logging |
+| **[IT_AI_Profile (AI Talent)](URL_REPO_CUA_BAN)** | Full-stack AI talent platform with multi-LLM adapters & security scanning | React 19 · FastAPI · PostgreSQL 17 · Redis 7 · Docker · ClamAV · Gitleaks · Gemini/OpenAI/Ollama |
 
 ---
 
