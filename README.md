@@ -1,16 +1,46 @@
-## Hi there 👋
+# Hi, I'm Lê Quang Phúc
 
-<!--
-**lequangphuc28102007-glitch/lequangphuc28102007-glitch** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Software Engineering Student · Full-stack & Backend Developer · Aspiring Solution Architect**
 
-Here are some ideas to get you started:
+I design and build maintainable web systems, optimization tools, and backend APIs—focusing on clean architecture, database modeling, and automated workflows.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### Tech Stack
+
+| Layer | Technologies |
+| :--- | :--- |
+| **Backend & Optimization** | Python 3.12, FastAPI, SQLAlchemy ORM, Pydantic v2, Alembic, Google OR-Tools |
+| **Frontend** | TypeScript, React 19, Next.js, Vite |
+| **Data & Messaging** | PostgreSQL 17, MySQL, Redis 7, RQ (Background Workers) |
+| **DevOps & Quality** | Docker, Docker Compose, GitHub Actions CI, Pytest, Ruff, ESLint |
+| **Security & Tooling** | JWT/RBAC, ClamAV, Gitleaks, `.env` Management, PowerShell |
+
+---
+
+### Featured Systems
+
+| Project | Focus | Tech Stack |
+| :--- | :--- | :--- |
+| **[ShiftSync](https://github.com/lequangphuc28102007-glitch/auto-shift-scheduler)** | Automated weekly staff scheduling & constraint optimization | Next.js · FastAPI · PostgreSQL · Redis/RQ · OR-Tools · Docker |
+| **[Event Management API](https://github.com/lequangphuc28102007-glitch/HCMKS25CNTT5_API_Event_Management)** | Secure REST API with JWT authentication, RBAC & migrations | FastAPI · SQLAlchemy · MySQL · Pydantic Settings |
+| **[EnglishFLOW](https://github.com/lequangphuc28102007-glitch)** | Interactive EdTech frontend with simulated dialogue flows | React · TypeScript · Modern UI/UX |
+| **[VoltGo Station](https://github.com/lequangphuc28102007-glitch)** | Applied data structures, algorithms & automated testing | Algorithms · Unit Testing |
+| **[Social Network SQL](https://github.com/lequangphuc28102007-glitch)** | Relational database design, indexing & stored procedures | SQL · Query Optimization |
+| **[Learning Portal API](https://github.com/lequangphuc28102007-glitch)** | Authorization middleware & request monitoring | Backend · Middleware · Logging |
+
+---
+
+### Current Focus
+
+- Deepening **System Design** and **Solution Architecture** fundamentals.
+- Expanding **ShiftSync** with architecture diagrams (C4/Mermaid), ADRs, and end-to-end tests.
+- Enforcing secret scanning (Gitleaks) and clean Git workflows across projects.
+
+---
+
+### Connect
+
+- **GitHub:** [@lequangphuc28102007-glitch](https://github.com/lequangphuc28102007-glitch)
+- **Email:** *(thêm email công việc/học tập của bạn)*
+- **Location:** Ho Chi Minh City, Vietnam
