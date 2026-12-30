@@ -29,12 +29,12 @@ Designing maintainable web systems, constraint-optimization tools, and clean bac
 
 | Project | Focus | Tech Stack |
 | :--- | :--- | :--- |
-| **[ShiftSync](https://github.com/lequangphuc28102007-glitch/auto-shift-scheduler)** | Automated weekly staff scheduling & constraint optimization | Next.js · FastAPI · PostgreSQL · Redis/RQ · OR-Tools · Docker |
-| **[IT_AI_Profile (AI Talent)](https://github.com/lequangphuc28102007-glitch)** | Full-stack AI talent platform with multi-LLM adapters & security scanning | React 19 · FastAPI · PostgreSQL 17 · Redis 7 · ClamAV · Gitleaks |
-| **[Event Management API](https://github.com/lequangphuc28102007-glitch/HCMKS25CNTT5_API_Event_Management)** | Secure REST API with JWT authentication, RBAC & migrations | FastAPI · SQLAlchemy · MySQL · Pydantic Settings |
-| **[EnglishFLOW](https://github.com/lequangphuc28102007-glitch)** | Interactive EdTech frontend with simulated dialogue flows | React · TypeScript · UI/UX |
-| **[VoltGo Station](https://github.com/lequangphuc28102007-glitch)** | Applied data structures, algorithms & automated testing | Algorithms · Unit Testing |
-| **[Social Network SQL](https://github.com/lequangphuc28102007-glitch)** | Relational database design, indexing & stored procedures | SQL · Query Optimization |
+| **[ShiftSync](https://github.com/quangphuc-dev/auto-shift-scheduler)** | Automated weekly staff scheduling & constraint optimization | Next.js · FastAPI · PostgreSQL · Redis/RQ · OR-Tools · Docker |
+| **[IT_AI_Profile (AI Talent)](https://github.com/quangphuc-dev)** | Full-stack AI talent platform with multi-LLM adapters & security scanning | React 19 · FastAPI · PostgreSQL 17 · Redis 7 · ClamAV · Gitleaks |
+| **[Event Management API](https://github.com/quangphuc-dev/HCMKS25CNTT5_API_Event_Management)** | Secure REST API with JWT authentication, RBAC & migrations | FastAPI · SQLAlchemy · MySQL · Pydantic Settings |
+| **[EnglishFLOW](https://github.com/quangphuc-dev)** | Interactive EdTech frontend with simulated dialogue flows | React · TypeScript · UI/UX |
+| **[VoltGo Station](https://github.com/quangphuc-dev)** | Applied data structures, algorithms & automated testing | Algorithms · Unit Testing |
+| **[Social Network SQL](https://github.com/quangphuc-dev)** | Relational database design, indexing & stored procedures | SQL · Query Optimization |
 
 ---
 
@@ -42,8 +42,8 @@ Designing maintainable web systems, constraint-optimization tools, and clean bac
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=lequangphuc28102007-glitch&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true" alt="GitHub Stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=lequangphuc28102007-glitch&layout=compact&theme=github_dark&hide_border=true" alt="Top Languages" />
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=quangphuc-dev&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true" alt="GitHub Stats" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=quangphuc-dev&layout=compact&theme=github_dark&hide_border=true" alt="Top Languages" />
 
 </div>
 
@@ -51,6 +51,6 @@ Designing maintainable web systems, constraint-optimization tools, and clean bac
 
 ### Connect
 
-- **GitHub:** [@lequangphuc28102007-glitch](https://github.com/lequangphuc28102007-glitch)
+- **GitHub:** [@quangphuc-dev](https://github.com/quangphuc-dev)
 - **Location:** Ho Chi Minh City, Vietnam
 - **Email:** *(thêm email của bạn vào đây)*
